@@ -1,0 +1,11 @@
+{
+  "name": "chagok-coding-village",
+  "version": "3.0.0",
+  "private": true,
+  "description": "우리 마을, 이장님 — 주민 의뢰로 배우는 코딩",
+  "engines": {"node": "22.x"},
+  "scripts": {
+    "build": "node scripts/build-vercel.js",
+    "test": "node tests/engine.test.js && node tests/board.test.js && node tests/vercel.test.js"
+  }
+}

@@ -1,0 +1,2 @@
+const fs=require('fs'),E=require('./board-engine.js');
+try{const d=JSON.parse(fs.readFileSync(0,'utf8'));if(d.fixture)E.fixtures[d.mission]=d.fixture;let result=E.simulate(d.mission,d.code);if(result.success&&d.mission==='adaptive')result=E.simulate(d.mission,d.code,{school:3,park:0,shelter:4});process.stdout.write(JSON.stringify({success:result.success}));}catch(e){process.stdout.write('{"success":false}');}

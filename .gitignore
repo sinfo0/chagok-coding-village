@@ -1,0 +1,11 @@
+data/
+test-data/
+__pycache__/
+*.sqlite3*
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+public/
+previous.html
